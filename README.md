@@ -4,6 +4,19 @@
 
 I use model evaluations, customer feedback and historical data to make product and operations decisions. The five cases below separate observations from proposed experiments. Each includes an interactive example and a source repository.
 
+## 可直接试用 · Hands-on projects
+
+[**四项运营实战**](https://wenjun-uni-projects.wenjunzeng.chatgpt.site/practice/) · [**English overview**](https://wenjun-uni-projects.wenjunzeng.chatgpt.site/practice/?lang=en)
+
+| 任务 | 打开工具 | 复核 |
+|---|---|---|
+| 确认 SWT 首两周排班和住房条件 | [学生核对卡](https://wenjun-uni-projects.wenjunzeng.chatgpt.site/practice/01-swt/try.html) | [方法与源码](https://github.com/wenjun-uni/swt-fieldbook/tree/main/operations) |
+| 发现误填采购量的询盘，记录 AI 核对成本 | [16 封模拟询盘](https://wenjun-uni-projects.wenjunzeng.chatgpt.site/practice/02-ai/) | [配对评测](https://github.com/wenjun-uni/ai-task-review) |
+| 对照英国市场的三款搅拌机，检查英文资料 | [选型与稿件核对](https://wenjun-uni-projects.wenjunzeng.chatgpt.site/practice/03-product/) | [来源与边界](https://github.com/wenjun-uni/product-copy-audit) |
+| 在 Mac 上完成第一条可用的中文回复 | [Ollama 中文教程](https://wenjun-uni-projects.wenjunzeng.chatgpt.site/practice/04-local/) | [录屏与复测](https://github.com/wenjun-uni/ollama-first-task-zh) |
+
+The tools include a student worksheet, a paired prompt evaluation, a product copy checker and a Mandarin onboarding exercise. Synthetic inputs, local observations and public specifications are labeled separately.
+
 ## 五个决策 · Selected work
 
 | 项目与证据 | 决策 | 体验 |
